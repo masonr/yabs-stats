@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-12T18:00:12Z",
+  "generated": "2026-12-12T19:00:13Z",
   "summary": {
-    "all_time": 2854568,
-    "today": 2189,
-    "last7": 23003,
-    "last30": 108734,
+    "all_time": 2854677,
+    "today": 2298,
+    "last7": 23112,
+    "last30": 108843,
     "since": "2025-07-04",
-    "updated": "2026-12-12T18:00:12Z"
+    "updated": "2026-12-12T19:00:13Z"
   },
   "history": [
     {
@@ -123167,13 +123167,17 @@
     },
     {
       "date": "2026-12-12",
-      "requests": 2189,
-      "unique_ips": 984,
-      "bytes": 1538891,
+      "requests": 2298,
+      "unique_ips": 1023,
+      "bytes": 1615522,
       "countries": [
         {
           "country": "AE",
           "requests": 2
+        },
+        {
+          "country": "AL",
+          "requests": 1
         },
         {
           "country": "AT",
@@ -123184,8 +123188,12 @@
           "requests": 24
         },
         {
-          "country": "BD",
+          "country": "AZ",
           "requests": 1
+        },
+        {
+          "country": "BD",
+          "requests": 0
         },
         {
           "country": "BE",
@@ -123193,11 +123201,11 @@
         },
         {
           "country": "BR",
-          "requests": 11
+          "requests": 13
         },
         {
           "country": "CA",
-          "requests": 47
+          "requests": 48
         },
         {
           "country": "CH",
@@ -123209,7 +123217,7 @@
         },
         {
           "country": "CN",
-          "requests": 30
+          "requests": 36
         },
         {
           "country": "CZ",
@@ -123217,7 +123225,7 @@
         },
         {
           "country": "DE",
-          "requests": 259
+          "requests": 270
         },
         {
           "country": "DK",
@@ -123233,15 +123241,15 @@
         },
         {
           "country": "FI",
-          "requests": 205
+          "requests": 219
         },
         {
           "country": "FR",
-          "requests": 83
+          "requests": 89
         },
         {
           "country": "GB",
-          "requests": 57
+          "requests": 59
         },
         {
           "country": "GR",
@@ -123249,7 +123257,7 @@
         },
         {
           "country": "HK",
-          "requests": 108
+          "requests": 113
         },
         {
           "country": "HU",
@@ -123257,7 +123265,7 @@
         },
         {
           "country": "ID",
-          "requests": 24
+          "requests": 25
         },
         {
           "country": "IE",
@@ -123269,7 +123277,7 @@
         },
         {
           "country": "IN",
-          "requests": 15
+          "requests": 17
         },
         {
           "country": "IT",
@@ -123277,11 +123285,11 @@
         },
         {
           "country": "JP",
-          "requests": 58
+          "requests": 63
         },
         {
           "country": "KR",
-          "requests": 37
+          "requests": 42
         },
         {
           "country": "KZ",
@@ -123301,11 +123309,11 @@
         },
         {
           "country": "MY",
-          "requests": 3
+          "requests": 4
         },
         {
           "country": "NL",
-          "requests": 51
+          "requests": 54
         },
         {
           "country": "NO",
@@ -123313,7 +123321,7 @@
         },
         {
           "country": "PL",
-          "requests": 5
+          "requests": 6
         },
         {
           "country": "PT",
@@ -123325,7 +123333,7 @@
         },
         {
           "country": "RU",
-          "requests": 8
+          "requests": 9
         },
         {
           "country": "SA",
@@ -123333,11 +123341,11 @@
         },
         {
           "country": "SE",
-          "requests": 11
+          "requests": 13
         },
         {
           "country": "SG",
-          "requests": 50
+          "requests": 57
         },
         {
           "country": "TH",
@@ -123357,7 +123365,11 @@
         },
         {
           "country": "US",
-          "requests": 1006
+          "requests": 1038
+        },
+        {
+          "country": "UY",
+          "requests": 1
         },
         {
           "country": "VN",
@@ -123370,67 +123382,67 @@
     {
       "country": "US",
       "country_code": "US",
-      "requests": 47778
+      "requests": 47810
     },
     {
       "country": "DE",
       "country_code": "DE",
-      "requests": 12482
+      "requests": 12493
     },
     {
       "country": "FI",
       "country_code": "FI",
-      "requests": 8484
+      "requests": 8498
     },
     {
       "country": "NL",
       "country_code": "NL",
-      "requests": 5416
+      "requests": 5419
     },
     {
       "country": "HK",
       "country_code": "HK",
-      "requests": 4850
+      "requests": 4855
     },
     {
       "country": "SG",
       "country_code": "SG",
-      "requests": 4665
+      "requests": 4672
     },
     {
       "country": "FR",
       "country_code": "FR",
-      "requests": 3910
+      "requests": 3916
     },
     {
       "country": "JP",
       "country_code": "JP",
-      "requests": 2689
+      "requests": 2694
     },
     {
       "country": "GB",
       "country_code": "GB",
-      "requests": 2521
+      "requests": 2523
     },
     {
       "country": "KR",
       "country_code": "KR",
-      "requests": 2444
+      "requests": 2449
     },
     {
       "country": "CA",
       "country_code": "CA",
-      "requests": 1479
+      "requests": 1480
     },
     {
       "country": "CN",
       "country_code": "CN",
-      "requests": 1443
+      "requests": 1449
     },
     {
       "country": "RU",
       "country_code": "RU",
-      "requests": 1256
+      "requests": 1257
     },
     {
       "country": "AU",
@@ -123440,12 +123452,12 @@
     {
       "country": "IN",
       "country_code": "IN",
-      "requests": 787
+      "requests": 789
     },
     {
       "country": "ID",
       "country_code": "ID",
-      "requests": 668
+      "requests": 669
     },
     {
       "country": "CL",
@@ -123455,17 +123467,17 @@
     {
       "country": "BR",
       "country_code": "BR",
-      "requests": 589
+      "requests": 591
     },
     {
       "country": "PL",
       "country_code": "PL",
-      "requests": 522
+      "requests": 523
     },
     {
       "country": "MY",
       "country_code": "MY",
-      "requests": 324
+      "requests": 325
     },
     {
       "country": "VN",
@@ -123475,7 +123487,7 @@
     {
       "country": "SE",
       "country_code": "SE",
-      "requests": 271
+      "requests": 273
     },
     {
       "country": "CH",
@@ -123585,7 +123597,7 @@
     {
       "country": "BD",
       "country_code": "BD",
-      "requests": 61
+      "requests": 60
     },
     {
       "country": "MD",
@@ -123620,7 +123632,7 @@
     {
       "country": "AL",
       "country_code": "AL",
-      "requests": 34
+      "requests": 35
     },
     {
       "country": "SA",
@@ -123733,6 +123745,11 @@
       "requests": 5
     },
     {
+      "country": "AZ",
+      "country_code": "AZ",
+      "requests": 5
+    },
+    {
       "country": "IS",
       "country_code": "IS",
       "requests": 5
@@ -123740,11 +123757,6 @@
     {
       "country": "VE",
       "country_code": "VE",
-      "requests": 4
-    },
-    {
-      "country": "AZ",
-      "country_code": "AZ",
       "requests": 4
     },
     {
@@ -123815,6 +123827,11 @@
     {
       "country": "SM",
       "country_code": "SM",
+      "requests": 1
+    },
+    {
+      "country": "UY",
+      "country_code": "UY",
       "requests": 1
     },
     {
@@ -123893,11 +123910,6 @@
       "requests": 0
     },
     {
-      "country": "UY",
-      "country_code": "UY",
-      "requests": 0
-    },
-    {
       "country": "IM",
       "country_code": "IM",
       "requests": 0
@@ -123969,11 +123981,6 @@
     }
   ],
   "hourly": [
-    {
-      "datetime": "2026-12-09T19:00:00Z",
-      "requests": 115,
-      "unique_ips": 110
-    },
     {
       "datetime": "2026-12-09T20:00:00Z",
       "requests": 139,
@@ -124322,13 +124329,18 @@
     {
       "datetime": "2026-12-12T17:00:00Z",
       "requests": 125,
-      "unique_ips": 116
+      "unique_ips": 121
+    },
+    {
+      "datetime": "2026-12-12T18:00:00Z",
+      "requests": 107,
+      "unique_ips": 103
     }
   ],
   "activity": [
     {
       "source": "eyeball",
-      "requests": 32869
+      "requests": 32988
     },
     {
       "source": "edgeWorkerFetch",
@@ -124343,7 +124355,7 @@
       "2026-12-09": 746,
       "2026-12-10": 334,
       "2026-12-11": 333,
-      "2026-12-12": 277
+      "2026-12-12": 288
     },
     "flagged_ips": [
       "45.33.120.141",
