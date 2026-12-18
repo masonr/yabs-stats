@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18T00:58:47Z",
+  "generated": "2026-12-18T01:00:32Z",
   "summary": {
-    "all_time": 2870522,
-    "today": 157,
-    "last7": 18143,
-    "last30": 103536,
+    "all_time": 2870525,
+    "today": 160,
+    "last7": 18146,
+    "last30": 103539,
     "since": "2025-07-04",
-    "updated": "2026-12-18T00:58:47Z"
+    "updated": "2026-12-18T01:00:32Z"
   },
   "history": [
     {
@@ -124623,9 +124623,9 @@
     },
     {
       "date": "2026-12-18",
-      "requests": 157,
-      "unique_ips": 100,
-      "bytes": 109958,
+      "requests": 160,
+      "unique_ips": 102,
+      "bytes": 112061,
       "countries": [
         {
           "country": "CL",
@@ -124665,7 +124665,7 @@
         },
         {
           "country": "KR",
-          "requests": 4
+          "requests": 3
         },
         {
           "country": "LV",
@@ -124685,7 +124685,7 @@
         },
         {
           "country": "US",
-          "requests": 105
+          "requests": 109
         }
       ]
     }
@@ -124694,7 +124694,7 @@
     {
       "country": "US",
       "country_code": "US",
-      "requests": 45636
+      "requests": 45640
     },
     {
       "country": "DE",
@@ -124739,7 +124739,7 @@
     {
       "country": "KR",
       "country_code": "KR",
-      "requests": 1754
+      "requests": 1753
     },
     {
       "country": "CN",
@@ -125299,11 +125299,6 @@
   ],
   "hourly": [
     {
-      "datetime": "2026-12-15T01:00:00Z",
-      "requests": 140,
-      "unique_ips": 138
-    },
-    {
       "datetime": "2026-12-15T02:00:00Z",
       "requests": 95,
       "unique_ips": 88
@@ -125655,14 +125650,14 @@
     },
     {
       "datetime": "2026-12-18T00:00:00Z",
-      "requests": 162,
-      "unique_ips": 101
+      "requests": 165,
+      "unique_ips": 104
     }
   ],
   "activity": [
     {
       "source": "eyeball",
-      "requests": 25365
+      "requests": 25369
     },
     {
       "source": "edgeWorkerFetch",
@@ -125677,7 +125672,7 @@
       "2026-12-15": 333,
       "2026-12-16": 1284,
       "2026-12-17": 329,
-      "2026-12-18": 3
+      "2026-12-18": 4
     },
     "flagged_ips": [
       "168.138.188.0",
