@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-25T11:00:19Z",
+  "generated": "2026-12-25T11:03:17Z",
   "summary": {
-    "all_time": 2892017,
-    "today": 1301,
-    "last7": 18842,
-    "last30": 101548,
+    "all_time": 2892026,
+    "today": 1310,
+    "last7": 18851,
+    "last30": 101557,
     "since": "2025-07-04",
-    "updated": "2026-12-25T11:00:19Z"
+    "updated": "2026-12-25T11:03:17Z"
   },
   "history": [
     {
@@ -126191,9 +126191,9 @@
     },
     {
       "date": "2026-12-25",
-      "requests": 1301,
-      "unique_ips": 703,
-      "bytes": 913704,
+      "requests": 1310,
+      "unique_ips": 705,
+      "bytes": 920096,
       "countries": [
         {
           "country": "AU",
@@ -126233,7 +126233,7 @@
         },
         {
           "country": "DE",
-          "requests": 147
+          "requests": 150
         },
         {
           "country": "EE",
@@ -126257,7 +126257,7 @@
         },
         {
           "country": "HK",
-          "requests": 85
+          "requests": 86
         },
         {
           "country": "ID",
@@ -126313,7 +126313,7 @@
         },
         {
           "country": "SG",
-          "requests": 35
+          "requests": 36
         },
         {
           "country": "TH",
@@ -126329,7 +126329,7 @@
         },
         {
           "country": "US",
-          "requests": 623
+          "requests": 627
         },
         {
           "country": "VE",
@@ -126350,12 +126350,12 @@
     {
       "country": "US",
       "country_code": "US",
-      "requests": 44364
+      "requests": 44368
     },
     {
       "country": "DE",
       "country_code": "DE",
-      "requests": 12500
+      "requests": 12503
     },
     {
       "country": "FI",
@@ -126365,7 +126365,7 @@
     {
       "country": "HK",
       "country_code": "HK",
-      "requests": 4748
+      "requests": 4749
     },
     {
       "country": "NL",
@@ -126380,7 +126380,7 @@
     {
       "country": "SG",
       "country_code": "SG",
-      "requests": 3160
+      "requests": 3161
     },
     {
       "country": "JP",
@@ -127306,14 +127306,19 @@
     },
     {
       "datetime": "2026-12-25T10:00:00Z",
-      "requests": 105,
-      "unique_ips": 104
+      "requests": 106,
+      "unique_ips": 110
+    },
+    {
+      "datetime": "2026-12-25T11:00:00Z",
+      "requests": 1,
+      "unique_ips": 1
     }
   ],
   "activity": [
     {
       "source": "eyeball",
-      "requests": 29243
+      "requests": 29265
     },
     {
       "source": "edgeWorkerFetch",
@@ -127328,7 +127333,7 @@
       "2026-12-22": 981,
       "2026-12-23": 2259,
       "2026-12-24": 573,
-      "2026-12-25": 1603
+      "2026-12-25": 1604
     },
     "flagged_ips": [
       "193.37.33.115",
