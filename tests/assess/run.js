@@ -151,6 +151,53 @@ test('json partial fio: null rows do not trigger a false throughput cap', () => 
     const res = YabsRules.assess(m, {});
     assert.ok(!has(res, 'disk', 'disk.throughput-cap'),
         'disk.throughput-cap must not fire when only one throughput value survived');
+    assert.ok(has(res, 'disk', 'disk.partial-fio', 'info'),
+        'missing disk.partial-fio for null rows');
+});
+
+test('json partial fio: primary-size loss constrains disk verdicts', () => {
+    const withNullRow = bs => {
+        const doc = JSON.parse(read('json-example.json'));
+        const row = doc.fio.find(e => e.bs === bs);
+        for (const key of ['speed_r', 'speed_w', 'speed_rw', 'iops_r', 'iops_w', 'iops_rw']) {
+            row[key] = null;
+        }
+        return YabsParse.parse(JSON.stringify(doc));
+    };
+
+    const res4 = YabsRules.assess(withNullRow('4k'), {});
+    assert.ok(has(res4, 'disk', 'disk.partial-fio', 'info'),
+        'missing disk.partial-fio when 4k is null');
+    assert.ok(!has(res4, 'disk', 'disk.ok'),
+        'disk.ok must not claim 4k/1m agreement when 4k is missing');
+
+    const res1 = YabsRules.assess(withNullRow('1m'), {});
+    assert.strictEqual(res1.derived.diskMedium, null,
+        'medium must not be classified without usable 1m throughput');
+    assert.ok(!has(res1, 'disk', 'disk.ok'),
+        'disk.ok must not fire when 1m is missing');
+});
+
+// ---------------------------------------------------------------------------
+// Partial fio text output (`--` placeholders)
+// ---------------------------------------------------------------------------
+
+test('text partial fio: -- cells are preserved and flagged', () => {
+    const m = parse('partial-fio.txt');
+    assert.ok(m.disk.rows['512k'], '512k row object missing');
+    assert.strictEqual(m.disk.rows['512k'].readMBps, null);
+    assert.strictEqual(m.disk.rows['512k'].writeIops, null);
+    assert.strictEqual(m.disk.rows['512k'].totalMBps, null);
+    assert.strictEqual(m.disk.rows['512k'].totalIops, null);
+
+    const res = YabsRules.assess(m, {});
+    const partial = find(res, 'disk', 'disk.partial-fio');
+    assert.ok(partial && partial.severity === 'info', 'missing info disk.partial-fio');
+    assert.ok(/512k/.test(partial.title), 'partial-fio finding should name 512k');
+    assert.ok(has(res, 'disk', 'disk.ok', 'ok'),
+        '512k failure alone should not suppress the 4k/1m positive check');
+    assert.ok(noWarnBad(res, 'disk'), 'partial fio alone should not warn');
+    assert.strictEqual(res.overall, 'healthy');
 });
 
 // ---------------------------------------------------------------------------

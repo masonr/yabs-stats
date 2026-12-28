@@ -109,6 +109,18 @@ const YabsRules = (function () {
             return { headline: 'Disk results invalid (ZFS warning)', findings: sortFindings(findings) };
         }
 
+        const fioRowKeys = ['readMBps', 'writeMBps', 'totalMBps', 'readIops', 'writeIops', 'totalIops'];
+        const partialBs = ['4k', '64k', '512k', '1m'].filter(bs =>
+            !rows[bs] || fioRowKeys.some(k => rows[bs][k] == null));
+        if (partialBs.length) {
+            findings.push(f('disk.partial-fio', 'info',
+                `Incomplete fio data for ${partialBs.join(', ')}`,
+                'Those block sizes failed or are missing measurements. Successful ' +
+                'measurements remain valid; treat missing values as unknown, not zero. ' +
+                'Re-run if the missing measurement matters.',
+                UO + '#fio-disk-speed-tests'));
+        }
+
         if (T1 != null) {
             if (T1 < 250) {
                 medium = 'hdd';
@@ -133,7 +145,7 @@ const YabsRules = (function () {
         const setHeadline = function () {
             headline = medium
                 ? `Consistent with ${label} — ${fmtInt(I4)} 4k IOPS, ${fmtInt(T1)} MB/s at 1m`
-                : `fio result — ${fmtInt(I4)} 4k IOPS (no 1m row parsed)`;
+                : `fio result — ${fmtInt(I4)} 4k IOPS (no usable 1m result)`;
         };
         setHeadline();
         derived.diskMedium = medium;
@@ -276,7 +288,8 @@ const YabsRules = (function () {
                 TD + '#testing-a-different-disk-or-partition'));
         }
 
-        if (medium && !findings.some(x => x.severity === 'warn' || x.severity === 'bad')) {
+        if (medium && I4 != null && T1 != null
+            && !findings.some(x => x.severity === 'warn' || x.severity === 'bad')) {
             findings.push(f('disk.ok', 'ok',
                 '4k and 1m agree on a storage class', 'Read/write symmetric.', A_FINGER));
         }

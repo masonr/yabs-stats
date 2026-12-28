@@ -103,7 +103,9 @@ const YabsParse = (function () {
     // -----------------------------------------------------------------------
 
     function parseFioCell(cell) {
-        const m = cell.trim().match(/([\d.]+)\s*([KMGTP]?B)\/s\s*(?:\(([^)]*)\))?/i);
+        const t = cell.trim();
+        if (/^--\s*(?:\(--\))?$/.test(t)) return { mbps: null, iops: null };
+        const m = t.match(/([\d.]+)\s*([KMGTP]?B)\/s\s*(?:\(([^)]*)\))?/i);
         if (!m) return null;
         return { mbps: speedToMBps(m[1] + ' ' + m[2] + '/s'), iops: m[3] ? iopsValue(m[3]) : null };
     }
