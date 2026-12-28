@@ -137,6 +137,22 @@ test('json: assess does not throw', () => {
     assert.ok(['healthy', 'mixed', 'concerning'].includes(res.overall));
 });
 
+test('json partial fio: null rows do not trigger a false throughput cap', () => {
+    const doc = JSON.parse(read('json-example.json'));
+    for (const bs of ['64k', '1m']) {
+        const row = doc.fio.find(e => e.bs === bs);
+        for (const key of ['speed_r', 'speed_w', 'speed_rw', 'iops_r', 'iops_w', 'iops_rw']) {
+            row[key] = null;
+        }
+    }
+    const m = YabsParse.parse(JSON.stringify(doc));
+    assert.strictEqual(m.disk.rows['64k'].totalMBps, null);
+    assert.strictEqual(m.disk.rows['1m'].totalIops, null);
+    const res = YabsRules.assess(m, {});
+    assert.ok(!has(res, 'disk', 'disk.throughput-cap'),
+        'disk.throughput-cap must not fire when only one throughput value survived');
+});
+
 // ---------------------------------------------------------------------------
 // Worked example A — modern NVMe dedicated server
 // ---------------------------------------------------------------------------

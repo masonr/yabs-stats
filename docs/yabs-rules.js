@@ -143,6 +143,7 @@ const YabsRules = (function () {
         const T4k = r4 ? r4.totalMBps : null;
         const tpVals = [T4k, T64, T1].filter(v => v != null);
         const tpCap = !!(r4 && r64 && r1 && I4 != null && I4 >= 10000
+            && tpVals.length === 3
             && Math.min.apply(null, tpVals) >= 0.90 * Math.max.apply(null, tpVals));
         if (tpCap) {
             findings.push(f('disk.throughput-cap', 'info',
